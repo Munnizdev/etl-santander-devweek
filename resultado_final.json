@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "User1",
+    "news": [
+      {
+        "icon": "https://digitalinnovationone.github.io/santander-dev-week-2023-api/icons/credit.svg",
+        "description": "\"Comece a construir seu futuro financeiro com investimentos responsáveis e diversificados!\""
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "User2",
+    "news": [
+      {
+        "icon": "https://digitalinnovationone.github.io/santander-dev-week-2023-api/icons/credit.svg",
+        "description": "Não tenho informações anteriores sobre o User2, mas vou criar uma resposta genérica:\n\n\"Comece a construir seu futuro financeiro com investimentos sustentáveis e diversificados!\""
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "User3",
+    "news": [
+      {
+        "icon": "https://digitalinnovationone.github.io/santander-dev-week-2023-api/icons/credit.svg",
+        "description": "\"Invista com sabedoria e diversifique seus fundos para alcançar seus objetivos financeiros.\""
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "User4",
+    "news": [
+      {
+        "icon": "https://digitalinnovationone.github.io/santander-dev-week-2023-api/icons/credit.svg",
+        "description": "\"Invista agora e construa seu futuro financeiro!\""
+      }
+    ]
+  }
+]
